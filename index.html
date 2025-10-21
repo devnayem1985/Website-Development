@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisionCraft - Premium Eyewear Brand</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#57b5e7',secondary:'#8dd3c7'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=Modern%20premium%20eyewear%20glasses%20floating%20in%20elegant%20minimalist%20studio%20environment%20with%20soft%20lighting%20and%20clean%20white%20background%2C%20professional%20product%20photography%20style%2C%20luxury%20aesthetic%2C%20sophisticated%20atmosphere%2C%20contemporary%20design%2C%20high-end%20optical%20frames%2C%20sleek%20metallic%20accents%2C%20refined%20craftsmanship%20details&width=1920&height=1080&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .floating-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .parallax {
+            transform: translateY(0);
+            transition: transform 0.1s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <nav class="bg-white/95 backdrop-blur-sm fixed w-full top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="font-['Pacifico'] text-2xl text-gray-900">logo</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                    <a href="#process" class="text-gray-700 hover:text-primary transition-colors">Process</a>
+                    <a href="#collection" class="text-gray-700 hover:text-primary transition-colors">Collection</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+                </div>
+                <button class="bg-primary text-white px-6 py-2 !rounded-button whitespace-nowrap hover:bg-primary/90 transition-colors">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-bg min-h-screen flex items-center relative">
+        <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent"></div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <h1 class="text-5xl lg:text-7xl font-bold text-gray-900 leading-tight">
+                        Crafting Vision,<br>
+                        <span class="text-primary">Defining Style</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed max-w-lg">
+                        We create premium eyewear that combines cutting-edge technology with timeless design, ensuring every frame tells a unique story of craftsmanship and innovation.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 !rounded-button whitespace-nowrap hover:bg-primary/90 transition-all hover-scale text-lg font-semibold">
+                            Explore Our Collection
+                        </button>
+                        <button class="border-2 border-gray-300 text-gray-700 px-8 py-4 !rounded-button whitespace-nowrap hover:border-primary hover:text-primary transition-all text-lg font-semibold">
+                            Watch Our Story
+                        </button>
+                    </div>
+                </div>
+                <div class="relative lg:block hidden">
+                    <div class="floating-animation">
+                        <img src="https://readdy.ai/api/search-image?query=Premium%20luxury%20eyeglasses%20frame%20isolated%20on%20transparent%20background%2C%20modern%20sophisticated%20design%2C%20high-quality%20optical%20frames%2C%20sleek%20metallic%20finish%2C%20professional%20product%20shot%2C%20contemporary%20style%2C%20elegant%20minimalist%20aesthetic%2C%20refined%20craftsmanship&width=600&height=600&seq=hero002&orientation=squarish" 
+                             alt="Premium Eyewear" class="w-full h-auto object-contain">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8 fade-in">
+                    <div class="space-y-4">
+                        <h2 class="text-sm font-semibold text-primary uppercase tracking-wider">About VisionCraft</h2>
+                        <h3 class="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
+                            Where Innovation Meets Tradition
+                        </h3>
+                    </div>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        For over three decades, we have been at the forefront of eyewear innovation, combining traditional craftsmanship with cutting-edge technology. Our commitment to excellence drives us to create frames that not only enhance vision but also express individual style.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Every pair of glasses we create undergoes meticulous attention to detail, from the initial design concept to the final quality inspection. We believe that exceptional eyewear should be both functional and beautiful, serving as an extension of your personality.
+                    </p>
+                    <div class="grid grid-cols-3 gap-8 pt-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary">30+</div>
+                            <div class="text-sm text-gray-600 mt-1">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary">500K+</div>
+                            <div class="text-sm text-gray-600 mt-1">Happy Customers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary">150+</div>
+                            <div class="text-sm text-gray-600 mt-1">Frame Designs</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20eyewear%20craftsman%20working%20on%20premium%20glasses%20frame%20in%20modern%20workshop%20studio%2C%20detailed%20craftsmanship%20process%2C%20precision%20tools%2C%20elegant%20workspace%2C%20artisan%20hands%20creating%20luxury%20optical%20frames%2C%20sophisticated%20manufacturing%20environment&width=600&height=700&seq=about001&orientation=portrait" 
+                         alt="Craftsmanship Process" class="w-full h-auto rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-xl shadow-lg">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="ri-award-line text-primary text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900">Premium Quality</div>
+                                <div class="text-sm text-gray-600">Certified Excellence</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-16 fade-in">
+                <h2 class="text-sm font-semibold text-primary uppercase tracking-wider">How We Operate</h2>
+                <h3 class="text-4xl lg:text-5xl font-bold text-gray-900">Our Core Pillars</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Three fundamental principles guide everything we do, ensuring exceptional quality and customer satisfaction.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-20">
+                <div class="text-center space-y-6 fade-in hover-scale">
+                    <div class="w-20 h-20 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto">
+                        <i class="ri-lightbulb-line text-primary text-3xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900">Design Innovation</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        We push the boundaries of eyewear design, incorporating the latest trends and technologies to create frames that are both stylish and functional.
+                    </p>
+                </div>
+                <div class="text-center space-y-6 fade-in hover-scale">
+                    <div class="w-20 h-20 bg-secondary/10 rounded-2xl flex items-center justify-center mx-auto">
+                        <i class="ri-hammer-line text-secondary text-3xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900">Quality Craftsmanship</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        Every frame is meticulously crafted by skilled artisans using premium materials and time-tested techniques passed down through generations.
+                    </p>
+                </div>
+                <div class="text-center space-y-6 fade-in hover-scale">
+                    <div class="w-20 h-20 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto">
+                        <i class="ri-heart-line text-primary text-3xl"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-900">Customer Experience</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        We provide personalized service and support throughout your journey, ensuring you find the perfect frames for your lifestyle and needs.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-3xl p-8 lg:p-12 fade-in">
+                <h4 class="text-3xl font-bold text-gray-900 text-center mb-12">Our Creation Process</h4>
+                <div class="grid md:grid-cols-5 gap-8">
+                    <div class="text-center space-y-4">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto text-white font-bold text-xl">1</div>
+                        <h5 class="font-semibold text-gray-900">Concept</h5>
+                        <p class="text-sm text-gray-600">Initial design sketches and concept development</p>
+                    </div>
+                    <div class="text-center space-y-4">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto text-white font-bold text-xl">2</div>
+                        <h5 class="font-semibold text-gray-900">Prototype</h5>
+                        <p class="text-sm text-gray-600">3D modeling and prototype creation</p>
+                    </div>
+                    <div class="text-center space-y-4">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto text-white font-bold text-xl">3</div>
+                        <h5 class="font-semibold text-gray-900">Crafting</h5>
+                        <p class="text-sm text-gray-600">Precision manufacturing and assembly</p>
+                    </div>
+                    <div class="text-center space-y-4">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto text-white font-bold text-xl">4</div>
+                        <h5 class="font-semibold text-gray-900">Quality Check</h5>
+                        <p class="text-sm text-gray-600">Rigorous testing and quality assurance</p>
+                    </div>
+                    <div class="text-center space-y-4">
+                        <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto text-white font-bold text-xl">5</div>
+                        <h5 class="font-semibold text-gray-900">Delivery</h5>
+                        <p class="text-sm text-gray-600">Careful packaging and worldwide shipping</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-16 fade-in">
+                <h2 class="text-sm font-semibold text-primary uppercase tracking-wider">Visual Impact</h2>
+                <h3 class="text-4xl lg:text-5xl font-bold text-gray-900">Style in Action</h3>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="space-y-4 fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20business%20woman%20wearing%20elegant%20premium%20eyeglasses%20in%20modern%20office%20environment%2C%20confident%20portrait%2C%20sophisticated%20style%2C%20contemporary%20workspace%2C%20natural%20lighting%2C%20executive%20fashion%2C%20refined%20aesthetic&width=400&height=500&seq=gallery001&orientation=portrait" 
+                         alt="Professional Style" class="w-full h-80 object-cover rounded-2xl hover-scale">
+                    <h4 class="text-xl font-semibold text-gray-900">Executive Collection</h4>
+                    <p class="text-gray-600">Professional frames for the modern workplace</p>
+                </div>
+                <div class="space-y-4 fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=Young%20creative%20professional%20wearing%20trendy%20designer%20eyeglasses%20in%20artistic%20studio%20space%2C%20casual%20contemporary%20style%2C%20creative%20workspace%2C%20natural%20light%2C%20modern%20aesthetic%2C%20lifestyle%20photography&width=400&height=500&seq=gallery002&orientation=portrait" 
+                         alt="Creative Style" class="w-full h-80 object-cover rounded-2xl hover-scale">
+                    <h4 class="text-xl font-semibold text-gray-900">Creative Series</h4>
+                    <p class="text-gray-600">Bold designs for creative minds</p>
+                </div>
+                <div class="space-y-4 fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=Stylish%20person%20wearing%20luxury%20vintage-inspired%20eyeglasses%20outdoors%20in%20urban%20setting%2C%20classic%20timeless%20style%2C%20city%20background%2C%20golden%20hour%20lighting%2C%20sophisticated%20fashion%2C%20elegant%20portrait&width=400&height=500&seq=gallery003&orientation=portrait" 
+                         alt="Classic Style" class="w-full h-80 object-cover rounded-2xl hover-scale">
+                    <h4 class="text-xl font-semibold text-gray-900">Timeless Classics</h4>
+                    <p class="text-gray-600">Enduring elegance for every occasion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center space-y-8 fade-in">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">Ready to Find Your Perfect Frame?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Discover our complete collection of premium eyewear, featuring customizable options and personalized fitting services.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <button class="bg-primary text-white px-10 py-4 !rounded-button whitespace-nowrap hover:bg-primary/90 transition-all hover-scale text-lg font-semibold">
+                        <i class="ri-eye-line mr-2"></i>
+                        Start Your Vision Journey
+                    </button>
+                    <button class="border-2 border-gray-300 text-gray-700 px-10 py-4 !rounded-button whitespace-nowrap hover:border-primary hover:text-primary transition-all text-lg font-semibold">
+                        <i class="ri-phone-line mr-2"></i>
+                        Schedule Consultation
+                    </button>
+                </div>
+            </div>
+            
+            <div class="mt-16 grid md:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-8 rounded-2xl text-center space-y-4 hover-scale">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
+                        <i class="ri-palette-line text-primary text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900">Custom Colors</h4>
+                    <p class="text-sm text-gray-600">Choose from 50+ frame colors</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl text-center space-y-4 hover-scale">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto">
+                        <i class="ri-focus-3-line text-secondary text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900">Lens Options</h4>
+                    <p class="text-sm text-gray-600">Premium lens technology</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl text-center space-y-4 hover-scale">
+                    <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto">
+                        <i class="ri-ruler-line text-primary text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900">Perfect Fit</h4>
+                    <p class="text-sm text-gray-600">Personalized measurements</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl text-center space-y-4 hover-scale">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto">
+                        <i class="ri-shield-check-line text-secondary text-2xl"></i>
+                    </div>
+                    <h4 class="text-lg font-semibold text-gray-900">Lifetime Warranty</h4>
+                    <p class="text-sm text-gray-600">Complete peace of mind</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="space-y-4">
+                    <div class="font-['Pacifico'] text-2xl">logo</div>
+                    <p class="text-gray-400">
+                        Crafting premium eyewear that combines innovation with timeless style.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Products</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Executive Collection</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Creative Series</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Timeless Classics</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sports Line</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Our Process</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Warranty</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                    <p class="text-gray-400 text-sm">
+                        © 2025 VisionCraft. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="scroll-animations">
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+
+    <script id="parallax-effect">
+        document.addEventListener('DOMContentLoaded', function() {
+            window.addEventListener('scroll', function() {
+                const scrolled = window.pageYOffset;
+                const parallaxElements = document.querySelectorAll('.parallax');
+                
+                parallaxElements.forEach(element => {
+                    const speed = 0.5;
+                    const yPos = -(scrolled * speed);
+                    element.style.transform = `translateY(${yPos}px)`;
+                });
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'Bg5VM7NGQFittyqQExdjMg';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
